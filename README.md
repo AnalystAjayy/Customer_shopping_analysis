@@ -49,6 +49,8 @@ The project covers data loading, exploratory data analysis (EDA), data cleaning,
 
 ### 5. Power BI Dashboard
 
+![Customer Behavior Dashboard](customer_behavior_dashboard.webp)
+
 - Built an interactive dashboard.
 - Created KPIs and business performance metrics.
 - Added charts, filters, and slicers.
@@ -56,6 +58,7 @@ The project covers data loading, exploratory data analysis (EDA), data cleaning,
 
 ### 6. Reporting & Presentation
 
+- **[View Full Project Presentation (PDF)](Customer_behaviorr_pdf.pdf)**
 - Prepared a detailed analytical report.
 - Summarized key findings and recommendations.
 - Created a professional presentation using Gamma.
